@@ -1,0 +1,25 @@
+{
+  "name": "eat-the-room",
+  "private": true,
+  "version": "1.0.0",
+  "description": "СЪЕШЬ КОМНАТУ — аркадная HTML5-игра для VK Games и автономного запуска",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "build:standalone": "node scripts/build-standalone.mjs",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "@vkontakte/vk-bridge": "^3.1.0",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
